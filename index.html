@@ -3,15 +3,46 @@
 
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Tic Tac Toe</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-    <h1>Tic Tac Toe Console Test</h1>
+    <main class="game">
+        <h1>Tic Tac Toe</h1>
 
-    <!-- Load your main script as a module -->
+        <p id="status" class="status" role="status" aria-live="polite">
+            Player 1's turn
+        </p>
+
+        <div id="board" class="board" role="grid" aria-label="Tic-Tac-Toe board">
+            <button type="button" class="cell" data-row="0" data-col="0" role="gridcell"
+                aria-label="Row 1, column 1"></button>
+            <button type="button" class="cell" data-row="0" data-col="1" role="gridcell"
+                aria-label="Row 1, column 2"></button>
+            <button type="button" class="cell" data-row="0" data-col="2" role="gridcell"
+                aria-label="Row 1, column 3"></button>
+
+            <button type="button" class="cell" data-row="1" data-col="0" role="gridcell"
+                aria-label="Row 2, column 1"></button>
+            <button type="button" class="cell" data-row="1" data-col="1" role="gridcell"
+                aria-label="Row 2, column 2"></button>
+            <button type="button" class="cell" data-row="1" data-col="2" role="gridcell"
+                aria-label="Row 2, column 3"></button>
+
+            <button type="button" class="cell" data-row="2" data-col="0" role="gridcell"
+                aria-label="Row 3, column 1"></button>
+            <button type="button" class="cell" data-row="2" data-col="1" role="gridcell"
+                aria-label="Row 3, column 2"></button>
+            <button type="button" class="cell" data-row="2" data-col="2" role="gridcell"
+                aria-label="Row 3, column 3"></button>
+        </div>
+
+        <button id="reset" class="reset" type="button">Restart game</button>
+    </main>
+
     <script type="module" src="script.js"></script>
-    <script type="module" src="rules.test.js"></script>
 </body>
 
 </html>
